@@ -1,0 +1,83 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #0D1B2A;
+  color: white;
+}
+
+/* BANNER */
+.banner {
+  background: #102A43;
+  padding: 20px;
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+/* NAVIGASI / MENU */
+.nav {
+  background: #1F3A5F;
+  text-align: center;
+  padding: 10px;
+}
+
+.nav a {
+  color: white;
+  margin: 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* CONTENT */
+.container {
+  width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 15px;
+  background: #17324D;
+  border-radius: 20px;
+}
+
+/* GALLERY */
+.grid {
+  text-align: center;
+}
+
+.grid img {
+  width: 220px;
+  height: 140px;
+  margin: 5px;
+  border-radius: 10px;
+}
+
+.desc {
+  font-size: 14px;
+}
+
+/* FORM */
+.form input, .form textarea {
+  width: 100%;
+  margin: 5px 0;
+  padding: 8px;
+}
+
+/* FOOTER */
+.footer {
+  width: 900px;
+  height: 50px;
+  margin: 10px;
+  background-color: #0D1B2A;
+  color: white;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+
+.waktu {
+  background: #0B2233;
+  padding: 5px;
+  text-align: center;
+  font-size: 14px;
+}
